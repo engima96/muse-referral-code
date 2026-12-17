@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://engima96.github.io/muse-referral-code/sitemap.xml
